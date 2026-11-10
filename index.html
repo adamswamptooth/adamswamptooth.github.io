@@ -2,50 +2,79 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
   <title>Adam S. Forsythe</title>
-  <meta name="description" content="Portfolio website for the contemporary artist, Adam S. Forsythe.">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="description" content="Adam S. Forsythe is a contemporary artist based in Bristol, England. Exhibitions, publications and interviews.">
+  <style>
+    * { box-sizing: border-box; }
+    html { background: #fff; color: #222; }
+    body { margin: 0; font: 15px/1.65 Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+    main { width: min(100% - 48px, 660px); margin: 64px auto 100px; }
+    figure { margin: 0 0 38px; }
+    img { display: block; width: 100%; height: auto; }
+    h1 { font-size: 20px; font-weight: 400; line-height: 1.3; margin: 0 0 18px; }
+    .bio { max-width: 580px; margin: 0; }
+    section { margin-top: 48px; }
+    h2 { font-size: 15px; font-weight: 600; margin: 0 0 20px; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    li { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 14px; margin: 0 0 13px; }
+    .link-list li { display: block; }
+    .year { color: #666; font-variant-numeric: tabular-nums; }
+    .detail { display: block; color: #666; font-size: 14px; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #666; }
+    a:focus-visible { outline: 2px solid #222; outline-offset: 4px; }
+    @media (max-width: 480px) {
+      main { width: calc(100% - 40px); margin-top: 28px; margin-bottom: 64px; }
+      figure { margin-bottom: 30px; }
+      section { margin-top: 38px; }
+      li { gap: 10px; }
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="site-home" href="index.html" aria-label="Home">
-        <img src="assets/images/logo.png" alt="Artist Name logo">
-      </a>
-      <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">Menu</button>
-      <nav class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="works.html">Work</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="cv.html">CV</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-    <nav class="menu-overlay" id="mobile-menu" data-menu-overlay aria-label="Mobile">
+  <main>
+    <figure><img src="assets/portrait.jpg" alt="Adam S. Forsythe seated beside a large green and yellow painting" width="1280" height="846" fetchpriority="high"></figure>
+    <h1>Adam S. Forsythe</h1>
+    <p class="bio">Adam S. Forsythe is a contemporary artist based in Bristol, England. His work has been exhibited in the UK, Europe, North America and Australia.</p>
+
+    <section aria-labelledby="exhibitions">
+      <h2 id="exhibitions">Exhibitions</h2>
       <ul>
-        <li class="mobile-home-link"><a href="index.html">Home</a></li>
-        <li><a href="works.html">Work</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="cv.html">CV</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><span class="year">2026</span><span>Beautiful Monsters<span class="detail">Superwow Gallery, Moffat Beach, Australia · Group</span></span></li>
+        <li><span class="year">2025</span><span>FONO<span class="detail">Bicep Press, Bristol, UK · Solo</span></span></li>
+        <li><span class="year">2025</span><span>They come at night<span class="detail">RARO, Genova, Italy · Solo</span></span></li>
+        <li><span class="year">2025</span><span>Works On Paper<span class="detail">Hunted Projects, Edinburgh, Scotland · Group</span></span></li>
+        <li><span class="year">2024</span><span>PRIVATE LIFE<span class="detail">Toxic Arts, London, UK · Group</span></span></li>
+        <li><span class="year">2024</span><span>Cunning Folk<span class="detail">Hunted Projects, Edinburgh, Scotland · Solo</span></span></li>
+        <li><span class="year">2024</span><span>Liaison<span class="detail">Better Go South, Stuttgart, Germany · Group</span></span></li>
+        <li><span class="year">2023</span><span>CARNIVALUS MAXIMUS<span class="detail">Shit Art Club, Los Angeles, USA · Group</span></span></li>
+        <li><span class="year">2023</span><span>Through the Looking Glass<span class="detail">AucArt, London, UK · Group</span></span></li>
+        <li><span class="year">2022</span><span>Sightings<span class="detail">Exhibit Gallery, Santander, Spain · Solo</span></span></li>
+        <li><span class="year">2021</span><span>Revolution: Art &amp; Change<span class="detail">The Holy Art, London, UK · Group</span></span></li>
+        <li><span class="year">2020</span><span>Group show<span class="detail">Shrine.nyc, Online · Group</span></span></li>
       </ul>
-    </nav>
-  </header>
+    </section>
 
-  <main class="main-content">
-    <h1 class="sr-only">Adam S. Forsythe</h1>
-    <figure class="hero-work">
-      <img src="assets/images/stoke-the-fire.jpeg" alt="artwork title 'Stoke the Fire' by Adam S. Forsythe, showing a large painting with vibrant colors and dynamic brushstrokes.">
-      <figcaption>
-        <strong>Stoke The Fire</strong>, 2025<br>
-        <span class="meta-line">Acrylic on canvas, 170 x 140 cm</span>
-      </figcaption>
-    </figure>
-    <a class="simple-link" href="works.html">View Selected Works</a>
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <ul>
+        <li><span class="year">2025</span><span>Kinda Weird Mag, Vol. 9</span></li>
+        <li><span class="year">2024</span><span>Fantasy Football Magazine, issue 1</span></li>
+        <li><span class="year">2024</span><span>ArtMaze Magazine, issues 34–37</span></li>
+        <li><span class="year">2023</span><span>Suboart Magazine, #6</span></li>
+        <li><span class="year">2023</span><span>Pavement Licker, No. 13</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="interviews">
+      <h2 id="interviews">Interviews &amp; features</h2>
+      <ul class="link-list">
+        <li><a href="https://artsinsquare.com/selected-artists/adam-forsythe">Artsinsquare — artist feature</a></li>
+        <li><a href="https://www.huntedprojects.com/interviews/adamsforsythe">Hunted Projects — interview</a></li>
+      </ul>
+    </section>
   </main>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>
